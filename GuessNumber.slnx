@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GuessNumber.App/GuessNumber.App.csproj" />
+    <Project Path="src/GuessNumber.Core/GuessNumber.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GuessNumber.Tests/GuessNumber.Tests.csproj" />
+  </Folder>
+</Solution>
